@@ -1,0 +1,51 @@
+### Gradle ###
+.gradle/
+build/
+
+# Gradle wrapper ko include rakhna zaroori hai taaki team bina gradle install kiye project chala sake
+!gradle/wrapper/gradle-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Isko ignore karna zaroori hai kyunki isme tumhari personal screen layout aur history hoti hai
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+
+### STS / Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+
+### VS Code ###
+.vscode/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Log Files & Operating System ###
+*.log
+.DS_Store
+Thumbs.db
+
+### Local Environment Settings ###
+# Agar tum kal ko application-local.yml banate ho, toh wo Git par nahi jani chahiye
+**/application-local.yml
+**/application-local.properties

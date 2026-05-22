@@ -1,0 +1,18 @@
+package com.scorestream.match.enums;
+
+public enum ReviewType {
+    PLAYER_REVIEW,
+    UMPIRE_REVIEW,
+    RUN_OUT_CHECK,
+    STUMPING_CHECK,
+    BOUNDARY_CHECK,
+    NO_BALL_CHECK,
+    CATCH_CHECK,
+    CONCUSSION_REVIEW,
+    RUN_OUT_REVIEW,
+    STUMPING_REVIEW,
+    BOUNDARY_REVIEW,
+    CATCH_REVIEW,
+    NO_BALL_REVIEW,
+    WIDE_REVIEW
+}

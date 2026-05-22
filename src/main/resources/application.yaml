@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: match-service
+
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER_NAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+    jpa:
+      hibernate:
+
+        # Default ab 'validate' hai, taaki data safe rahe
+        ddl-auto: ${HIBERNATE_DDL_AUTO:validate}
+      show-sql: ${SPRING_JPA_SHOW_SQL:false}
+      properties:
+        hibernate:
+          format_sql: ${SPRING_JPA_FORMAT_SQL:false}
+
+server:
+  port: ${SERVER_PORT:8088}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8762/eureka}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        # Sirf safe endpoints open rakhe hain
+        include: ${MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE:health,info}
+
+
+  springdoc:
+    swagger-ui:
+      path: /swagger-ui.html
+      operations-sorter: method
+    api-docs:
+      path: /v3/api-docs
